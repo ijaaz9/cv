@@ -1,0 +1,126 @@
+cv:
+  name: "Mogamat I'jaaz Lagardien"
+  location: "Cape Town, Western Cape, South Africa"
+  email: "ijaazlagardien@gmail.com"
+  phone: "+27 81 478 2709"
+  social_networks:
+    - network: "LinkedIn"
+      username: "ijaaz-l"
+    - network: "GitHub"
+      username: "ijaaz9"
+  sections:
+    summary:
+      - "Senior Software Engineer and Team Lead with extensive experience building scalable, high-performance payment platforms and enterprise systems."
+      - "Strong expertise in Java, Spring Boot, microservices, and cloud-native architectures. Passionate about clean code, mentoring engineers, reducing technical debt, and delivering reliable solutions in agile environments."
+    education:
+      - institution: "Cape Peninsula University of Technology"
+        area: "Information Technology"
+        degree: "BTech"
+        start_date: 2017
+        end_date: 2021
+        location: "Cape Town, South Africa"
+      - institution: "Cape Peninsula University of Technology"
+        area: "Information Technology"
+        degree: ND
+        start_date: 2014
+        end_date: 2016
+        location: Cape Town, South Africa
+    experience:
+      - company: PayU GPO (acquired by Rapyd)
+        position: Software Engineer → Senior Software Engineer / Team Lead
+        location: Cape Town, South Africa
+        start_date: 2021-07
+        highlights:
+          - Continued in the same engineering role and platform following PayU GPO’s acquisition by Rapyd.
+          - Began building new microservices on the Rapyd technology stack, upskilling to TypeScript and contributing to services aligned with Rapyd’s platform standards.
+          - Progressed from Software Engineer to Senior Software Engineer and Team Lead based on technical impact and leadership.
+          - Played a key role in rebuilding a legacy monolithic treasury and payment system into a suite of scalable, cloud-native microservices.
+          - Led and contributed to the decomposition of critical payment and treasury domains, improving scalability, resilience, and deployment velocity.
+          - Designed and implemented Spring Boot–based microservices deployed on Kubernetes, supporting high-throughput payment processing.
+          - Worked extensively on transaction processing, settlement, reconciliation, and treasury-related workflows.
+          - Mentored junior engineers through code reviews, architectural discussions, and day-to-day technical guidance.
+          - Collaborated with product owners, architects, and external stakeholders across regions to deliver business-critical payment features.
+          - Drove adoption of newer Java versions and Spring Boot 3, while actively reducing technical debt across the platform.
+          - Managed and maintained GitLab CI/CD pipelines across the Africa region, ensuring reliable and repeatable deployments.
+          - Operated in a fully agile environment, contributing to sprint planning, estimations, and production support.
+      - company: Scrums.com
+        position: Senior Software Engineer (Contractor)
+        location: Remote
+        start_date: 2025-02
+        end_date: 2025-05
+        highlights:
+        - Engaged as a senior contractor on a high-impact fintech project focused on secure international payment processing.
+        - Led the design and implementation of a Spring Boot–based microservice integrating with Fexco’s Dynamic Currency Conversion (DCC) REST API.
+        - Enabled real-time multi-currency pricing and settlement, enhancing the international customer payment experience.
+        - Implemented reverse integration with Visa Cybersource to support secure payment authorization, tokenization, and transaction lifecycle management.
+        - Designed integration flows with a strong focus on security, idempotency, and fault tolerance.
+        - Collaborated closely with client architects and product stakeholders to align technical solutions with payment compliance and business requirements.
+        - Delivered production-ready, containerized services with an emphasis on scalability, resilience, and operational stability.
+        - Contributed to API design, validation, error handling strategies, and performance optimizations under tight delivery timelines.
+      - company: Achievement Awards Group (PTY) Ltd
+        position: Analyst Developer (Contractor)
+        location: Remote
+        start_date: 2020-05
+        end_date: 2020-09
+        highlights:
+        - Contracted as an Analyst Developer on the rebuild of the Standard Bank UCount loyalty and rewards portal.
+        - Contributed to backend feature development and defect resolution within a legacy PHP-based platform.
+        - Assisted in implementing enhancements to core user-facing functionality and integration points.
+        - Applied front-end styling improvements to improve usability and visual consistency across the portal.
+        - Worked collaboratively within a cross-functional team to deliver changes under tight timelines.
+        - Ensured changes aligned with enterprise quality standards expected for a major banking client.
+      - company: Ignite Advisory Services (PTY) Ltd
+        position: Software Engineer
+        location: Bellville, Western Cape, South Africa
+        start_date: 2017-09
+        end_date: 2021-06
+        highlights:
+        - Worked on a long-running, in-house web platform used by local municipalities to support performance tracking, evaluation, and legislative compliance.
+        - Developed and maintained backend functionality supporting municipal performance management frameworks and compliance reporting.
+        - Implemented features enabling monitoring of legislative requirements and governance metrics across multiple municipal entities.
+        - Enhanced data models and business logic to support complex, rule-driven evaluation processes.
+        - Delivered new platform features using Java, Groovy, and the Grails framework within a production enterprise environment.
+        - Worked across backend and frontend layers to implement user-facing enhancements and internal system improvements.
+        - Collaborated closely with domain experts and stakeholders to translate legislative and governance requirements into technical solutions.
+        - Supported ongoing platform stability, bug fixes, and incremental improvements over multiple release cycles.
+      - company: Achievement Awards Group (PTY) Ltd
+        position: Intern Analyst Developer
+        location: Westlake, Cape Town
+        start_date: 2016-06
+        end_date: 2017-08
+        highlights:
+        - Worked as part of the PL/SQL team supporting data-intensive systems for large enterprise clients.
+        - Designed and implemented a PL/SQL-based data reconciliation system to identify and resolve discrepancies between transactional datasets.
+        - Wrote complex SQL queries, stored procedures, and validation logic to ensure data accuracy and consistency.
+        - Assisted in analyzing data mismatches and supporting investigation of reconciliation failures.
+        - Contributed bug fixes and functional enhancements to the Standard Bank UCount loyalty platform.
+        - Worked across backend and front-end layers, gaining exposure to full-stack development in a production environment.
+        - Collaborated with senior developers and analysts to understand business rules and translate them into technical solutions.
+        - Gained early exposure to enterprise-quality standards, data correctness requirements, and production support workflows.
+      - company: AV Custom Solutions (PTY) Ltd
+        position: IT Technician (Holiday Job)
+        location: Cape Town, South Africa
+        start_date: 2015-12
+        end_date: 2016-02
+        highlights:
+        - Performed end-to-end workstation setup including OS installation, hardware configuration, driver setup, and user readiness testing.
+        - Installed, terminated, and tested structured network cabling (Ethernet) for small business and residential environments.
+        - Assisted with CCTV system installations including camera mounting, cabling, DVR/NVR configuration, and basic network connectivity.
+        - Supported on-site troubleshooting of hardware, network, and connectivity issues.
+        - Assisted senior installers with system diagnostics and post-installation verification to ensure operational stability.
+        - Gained hands-on exposure to physical networking, on-prem infrastructure, and field-based technical problem solving.
+    references:
+      - label: Julreich Fortuin
+        details: "Director, AV Custom Solutions (PTY) Ltd • Mobile: 083 289 3901"
+      - label: Niamatullah Edwards
+        details: "Senior Analyst Developer, Achievement Awards Group (PTY) Ltd • Mobile: 061 420 7394 • Email: niamaster@gmail.com"
+      - label: Kelvin Andrews
+        details: "Senior Java Developer, Ignite Advisory Services (PTY) Ltd (2017-2018) • Mobile: 076 906 9539"
+      - label: Sedick Baatjes
+        details: "Scrum Master, PayU South Africa • Mobile: 071 072 7092 • Email: Sedick147@gmail.com"
+      - label: Hadley Scholtz
+        details: "Team Lead, PayU South Africa • Mobile: 060 506 0918"
+      - label: Rohit Phuge
+        details: "Solutions Architect, PayU South Africa (Based in India) • Mobile: 073 279 6409 / +91 976 683 4195 • Email: rohit.phuge@gmail.com"
+      - label: Kirk Daries
+        details: "Solutions Architect, PayU South Africa • Mobile: 083 232 2443"
